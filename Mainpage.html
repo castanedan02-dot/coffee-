@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Purchase</title>
+</head>
+<body>
+
+    <!-- Header with navigation -->
+    <header>
+        <h1>Coffee Shop</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="coffee.html">Coffee Menu</a>
+        </nav>
+        <hr>
+    </header>
+
+    <p>Please select an item from our inventory below.</p>
+    <em>Please fill out each form in full.</em>
+
+    <form action="thankyou.html">
+
+        <!-- Name -->
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <!-- Coffee Options -->
+        <p>Select your coffee flavor(s):</p>
+        <label>
+            <input type="checkbox" name="coffee" value="Espresso">
+            Espresso - $3.50
+        </label><br>
+        <label>
+            <input type="checkbox" name="coffee" value="Latte">
+            Latte - $4.00
+        </label><br>
+        <label>
+            <input type="checkbox" name="coffee" value="Cappuccino">
+            Cappuccino - $4.25
+        </label><br>
+        <label>
+            <input type="checkbox" name="coffee" value="Mocha">
+            Mocha - $4.75
+        </label><br><br>
+
+        <!-- Payment Options -->
+        <p>Select your payment type:</p>
+        <label>
+            <input type="radio" name="payment" value="Visa" required> Visa
+        </label><br>
+        <label>
+            <input type="radio" name="payment" value="Discover"> Discover
+        </label><br>
+        <label>
+            <input type="radio" name="payment" value="MasterCard"> Master Card
+        </label><br><br>
+
+        <!-- Buttons -->
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
